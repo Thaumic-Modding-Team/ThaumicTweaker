@@ -2,6 +2,7 @@
 ## 1.3.6
 ### Fixed
 - Fixed max charge tooltip
+- Fixed missing Hungry Chest animation from Thaumcraft 4
 
 ---
 

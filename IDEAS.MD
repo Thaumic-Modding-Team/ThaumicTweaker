@@ -20,7 +20,6 @@
 - Allow Golems to activate Infusion Altar.
 
 ## Animations and Effects
-- Hungry chest nomming animation doesn't play
 - Silverwood leaves don't produce particles like they do in older thaumcraft versions. (Might be intentional to reduce lag)
 - Overlay effect when a warp event happens (still exists, you can see it when you have Death Gaze active)
 - Additionally, could research aid items placed in the world also be given a visual hint when they're accessible by a research table? Perhaps temphis runes floating around them, or maybe the enchanting table bookshelf runes particle effect?

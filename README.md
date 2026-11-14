@@ -19,6 +19,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
 - Fixed Magical Hand Mirrors not being placeable on pedestals
 - Fixed Firebat hitbox eye height
+- Fixed missing Hungry Chest animation from Thaumcraft 4
 
 ---
 
