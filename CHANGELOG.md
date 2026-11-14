@@ -1,8 +1,13 @@
 # Changelog ThaumicTweaker
+## 1.3.7
+### Fixed
+- Fixed missing Hungry Chest animation from Thaumcraft 4
+
+---
+
 ## 1.3.6
 ### Fixed
 - Fixed max charge tooltip
-- Fixed missing Hungry Chest animation from Thaumcraft 4
 
 ---
 
