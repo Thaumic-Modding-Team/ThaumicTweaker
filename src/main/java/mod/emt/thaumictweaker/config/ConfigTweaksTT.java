@@ -47,6 +47,8 @@ public class ConfigTweaksTT {
     public static PrimalCrusherCategory primal_crusher = new PrimalCrusherCategory();
     @Config.Name("Research Table Tweaks")
     public static ResearchTableCategory research_table = new ResearchTableCategory();
+    @Config.Name("Thaumometer Tweaks")
+    public static ThaumometerCategory thaumometer = new ThaumometerCategory();
     @Config.Name("Thaumonomicon Tweaks")
     public static ThaumonomiconCategory thaumonomicon = new ThaumonomiconCategory();
     @Config.Name("Tooltip Tweaks")
@@ -388,6 +390,12 @@ public class ConfigTweaksTT {
         @Config.Name("Research Aid Horizontal Search Distance")
         @Config.Comment("Adjusts the horizontal search area when the Research Table scans nearby blocks for Research Aids.")
         public int aidSearchHorizontal = 4;
+    }
+
+    public static class ThaumometerCategory {
+        @Config.Name("Enhanced First Person Thaumometer")
+        @Config.Comment("Enables an enhanced first person view for the Thaumometer based on 1.7.10 (Thaumcraft 4).")
+        public boolean enhancedFirstPersonThaumometer = false;
     }
 
     public static class ThaumonomiconCategory {

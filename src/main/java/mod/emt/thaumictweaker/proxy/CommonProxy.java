@@ -5,6 +5,7 @@ import mod.emt.thaumictweaker.config.ConfigOverhaulsTT;
 import mod.emt.thaumictweaker.config.ConfigTweaksTT;
 import mod.emt.thaumictweaker.events.BrainJarCapabilityHandler;
 import mod.emt.thaumictweaker.events.ChampionMobHandler;
+import mod.emt.thaumictweaker.events.FirstPersonModelHandler;
 import mod.emt.thaumictweaker.events.RunicShieldingHandler;
 import mod.emt.thaumictweaker.network.PacketHandlerTT;
 import mod.emt.thaumictweaker.util.libs.ModIds;
@@ -24,6 +25,7 @@ public class CommonProxy {
         if (ModIds.crafttweaker.isLoaded) MinecraftForge.EVENT_BUS.register(new CrafttweakerTT());
 
         if (ConfigTweaksTT.brain_jar.enableFluidSupport) MinecraftForge.EVENT_BUS.register(new BrainJarCapabilityHandler());
+        if (ConfigTweaksTT.thaumometer.enhancedFirstPersonThaumometer) MinecraftForge.EVENT_BUS.register(new FirstPersonModelHandler());
         if (ConfigOverhaulsTT.championMobOverhaul) MinecraftForge.EVENT_BUS.register(new ChampionMobHandler());
         if (ConfigOverhaulsTT.runicShieldingOverhaul) MinecraftForge.EVENT_BUS.register(new RunicShieldingHandler());
     }

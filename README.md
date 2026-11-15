@@ -129,6 +129,8 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
   - Increase the vertical search area when the Research Table looks for nearby research aids
 - **Thaumaturge's Robes Tweaks:**
   - Modify the Vis discount granted by each piece of armor
+- **Thaumometer Tweaks:**
+  - Enable an enhanced first person view for the Thaumometer based on 1.7.10
 - **Thaumonomicon Tweaks:**
   - Disable zoom while browsing Thamonomicon categories
 - **Tooltip Tweaks:**

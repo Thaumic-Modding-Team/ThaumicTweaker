@@ -1,5 +1,7 @@
 # Changelog ThaumicTweaker
 ## 1.3.7
+### Added
+- Added a new tweak to have an enhanced first person based on Thaumcraft 4 for the Thaumometer
 ### Fixed
 - Fixed missing Hungry Chest animation from Thaumcraft 4
 
