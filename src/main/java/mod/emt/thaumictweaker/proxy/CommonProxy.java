@@ -3,10 +3,7 @@ package mod.emt.thaumictweaker.proxy;
 import mod.emt.thaumictweaker.compat.crafttweaker.CrafttweakerTT;
 import mod.emt.thaumictweaker.config.ConfigOverhaulsTT;
 import mod.emt.thaumictweaker.config.ConfigTweaksTT;
-import mod.emt.thaumictweaker.events.BrainJarCapabilityHandler;
-import mod.emt.thaumictweaker.events.ChampionMobHandler;
-import mod.emt.thaumictweaker.events.FirstPersonModelHandler;
-import mod.emt.thaumictweaker.events.RunicShieldingHandler;
+import mod.emt.thaumictweaker.events.*;
 import mod.emt.thaumictweaker.network.PacketHandlerTT;
 import mod.emt.thaumictweaker.util.libs.ModIds;
 import net.minecraft.entity.Entity;
@@ -23,6 +20,7 @@ import java.util.List;
 public class CommonProxy {
     public void preInit() {
         if (ModIds.crafttweaker.isLoaded) MinecraftForge.EVENT_BUS.register(new CrafttweakerTT());
+        if (ModIds.expandedevents.isLoaded) MinecraftForge.EVENT_BUS.register(new ExpandedEventsEventHandler());
 
         if (ConfigTweaksTT.brain_jar.enableFluidSupport) MinecraftForge.EVENT_BUS.register(new BrainJarCapabilityHandler());
         if (ConfigTweaksTT.thaumometer.enhancedFirstPersonThaumometer) MinecraftForge.EVENT_BUS.register(new FirstPersonModelHandler());

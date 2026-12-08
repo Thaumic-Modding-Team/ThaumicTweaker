@@ -7,6 +7,7 @@ import javax.annotation.Nullable;
 @SuppressWarnings("unused")
 public enum ModIds {
     crafttweaker(ConstIds.crafttweaker),
+    expandedevents(ConstIds.expanded_events, ConstVersions.expanded_events, true, false),
     modtweaker(ConstIds.modtweaker),
     thaumcraft_fix(ConstIds.thaumcraft_fix),
     thaumic_augmentation(ConstIds.thaumic_augmentation),
@@ -40,6 +41,7 @@ public enum ModIds {
 
     public static class ConstIds {
         public static final String crafttweaker = "crafttweaker";
+        public static final String expanded_events = "expandedevents";
         public static final String modtweaker = "modtweaker";
         public static final String thaumcraft = "thaumcraft";
         public static final String thaumcraft_fix = "thaumcraftfix";
@@ -48,6 +50,7 @@ public enum ModIds {
     }
 
     public static class ConstVersions {
+        public static final String expanded_events = "1.3.4";
         public static final String thaumic_wonders = "2.0.0";
     }
 }
