@@ -5,7 +5,8 @@
 - Added missing animation that played when Hungry Chests ate an item
 - Added Expanded Events compat for the Charm of Undying protecting the player from death
 - Added fix for Exchange focus effect not functioning with modded gauntlets
-
+- Added a new tweak that allows scrolling through research and recipe pages using the mouse wheel
+- Added a new tweak that allows right-clicking to exit research pages or close overlays 
 ---
 
 ## 1.3.6
