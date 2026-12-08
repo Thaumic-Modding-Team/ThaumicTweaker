@@ -115,10 +115,10 @@ public abstract class GuiResearchPageMixin extends GuiScreen {
                 return;
             }
 
-            if(wheel > 0 && this.recipePage < this.recipePageMax) {
+            if(wheel < 0 && this.recipePage < this.recipePageMax) {
                 ++this.recipePage;
                 this.mc.player.playSound(SoundsTC.page, 0.7F, 0.9F);
-            } else if(wheel < 0 && this.recipePage > 0) {
+            } else if(wheel > 0 && this.recipePage > 0) {
                 --this.recipePage;
                 this.mc.player.playSound(SoundsTC.page, 0.7F, 0.9F);
             }
