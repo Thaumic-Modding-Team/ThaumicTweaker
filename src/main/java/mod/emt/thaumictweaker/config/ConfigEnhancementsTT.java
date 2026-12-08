@@ -58,6 +58,9 @@ public class ConfigEnhancementsTT {
     @Config.Name("Research Page Navigation")
     public static ResearchPageNavigationCategory researchPageNavigation = new ResearchPageNavigationCategory();
 
+    @Config.Name("Theorycrafting")
+    public static TheorycraftingCategory theorycrafting = new TheorycraftingCategory();
+
     @Config.Name("Suppress Creative Warp Events")
     @Config.Comment("Suppresses Warp Events for players in Creative mode.")
     public static boolean suppressCreativeWarpEvents = true;
@@ -99,6 +102,12 @@ public class ConfigEnhancementsTT {
         @Config.Name("Right-Click to Exit")
         @Config.Comment("Allows right-clicking to exit research pages or close overlays.")
         public boolean enableRightClickExit = true;
+    }
+
+    public static class TheorycraftingCategory {
+        @Config.Name("Restore Unused Theorycraft Cards")
+        @Config.Comment({"Restores the Draconic Studies and Find Truth cards back into the theorycrafting minigame.", "Dragonic Studies requires the Dragon Egg as a research aid to encounter."})
+        public boolean restoreUnusedCards = true;
     }
 
     static {

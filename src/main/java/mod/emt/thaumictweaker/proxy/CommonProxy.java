@@ -1,6 +1,7 @@
 package mod.emt.thaumictweaker.proxy;
 
 import mod.emt.thaumictweaker.compat.crafttweaker.CrafttweakerTT;
+import mod.emt.thaumictweaker.config.ConfigEnhancementsTT;
 import mod.emt.thaumictweaker.config.ConfigOverhaulsTT;
 import mod.emt.thaumictweaker.config.ConfigTweaksTT;
 import mod.emt.thaumictweaker.events.*;
@@ -11,8 +12,12 @@ import net.minecraft.entity.EnumCreatureType;
 import net.minecraft.world.biome.Biome;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.registry.EntityRegistry;
+import thaumcraft.api.research.theorycraft.TheorycraftManager;
 import thaumcraft.common.entities.monster.EntityBrainyZombie;
 import thaumcraft.common.entities.monster.EntityGiantBrainyZombie;
+import thaumcraft.common.lib.research.theorycraft.AidDragonEgg;
+import thaumcraft.common.lib.research.theorycraft.CardDragonEgg;
+import thaumcraft.common.lib.research.theorycraft.CardTruth;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -30,6 +35,11 @@ public class CommonProxy {
 
     public void init() {
         PacketHandlerTT.init();
+        if (ConfigEnhancementsTT.theorycrafting.restoreUnusedCards) {
+            TheorycraftManager.registerAid(new AidDragonEgg());
+            TheorycraftManager.registerCard(CardDragonEgg.class);
+            TheorycraftManager.registerCard(CardTruth.class);
+        }
     }
 
     public void postInit() {
