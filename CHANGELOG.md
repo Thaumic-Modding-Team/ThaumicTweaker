@@ -9,6 +9,7 @@
 - Added a new tweak that allows right-clicking to exit research pages or close overlays 
 - Restored unused theorycrafting cards (Draconic Studies and Find Truth) back into the research minigame
 - Restored an unused research aid (Dragon Egg) back into the research minigame, this is required to encounter the Draconic Studies card
+- Added fix to the Analyze theorycraft card, which originally didn't appear in the research minigame despite being registered
 ---
 
 ## 1.3.6

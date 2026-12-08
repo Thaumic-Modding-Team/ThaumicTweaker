@@ -8,6 +8,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 ---
 
 ## Fixes
+- Fixed the Analyze theorycraft card not appearing in the research minigame despite being registered
 - Fixed Boots of the Traveler and Cloud Ring screen shake and damage sound when taking zero fall damage
 - Fixed Champions potentially having the wrong name in servers
 - Fixed Exchange effect not working with modded caster's gauntlets
