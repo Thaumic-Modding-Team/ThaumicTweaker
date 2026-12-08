@@ -2,8 +2,9 @@
 ## 1.3.7
 ### Added
 - Added a new tweak to have an enhanced first person based on Thaumcraft 4 for the Thaumometer
-### Fixed
-- Fixed missing Hungry Chest animation from Thaumcraft 4
+- Added missing animation that played when Hungry Chests ate an item
+- Added Expanded Events compat for the Charm of Undying protecting the player from death
+- Added fix for Exchange focus effect not functioning with modded gauntlets
 
 ---
 

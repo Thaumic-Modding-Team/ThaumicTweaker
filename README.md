@@ -9,17 +9,18 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 
 ## Fixes
 - Fixed Boots of the Traveler and Cloud Ring screen shake and damage sound when taking zero fall damage
-- Fixed Hand Mirror not being able to be placed on pedestals
-- Fixed Giant Taintacles spawning with reduced health
-- Fixed Primal Crusher and all void tools re-equipping when repairing
-- Fixed most void tools not having `Lesser Sapping` on their tooltips
-- Fixed Thaumometer displaying particles when stored in first hotbar slot
-- Fixed champions potentially having the wrong name in servers
-- Fixed Flux Fifts not collapsing when completely being drained by machines and devices such as Void Siphons
-- Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
-- Fixed Magical Hand Mirrors not being placeable on pedestals
+- Fixed Champions potentially having the wrong name in servers
+- Fixed Exchange effect not working with modded caster's gauntlets
 - Fixed Firebat hitbox eye height
-- Fixed missing Hungry Chest animation from Thaumcraft 4
+- Fixed Flux Rifts not collapsing when completely being drained by machines and devices such as Void Siphons
+- Fixed Giant Taintacles spawning with reduced health
+- Fixed Hand Mirror not being able to be placed on pedestals
+- Fixed Hungry Chests not playing animation when eating items
+- Fixed Magical Hand Mirrors not being placeable on pedestals
+- Fixed Primal Crusher and all void tools re-equipping when repairing
+- Fixed Thaumometer displaying particles when stored in first hotbar slot
+- Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
+- Fixed Void Metal Tools not having `Lesser Sapping` on their tooltips
 
 ---
 
