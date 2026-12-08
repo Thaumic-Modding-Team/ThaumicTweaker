@@ -5,9 +5,6 @@
 - Cheaper recipe for greater foci
 - There might be a few other recipes (?)
 
-### Mod Merging
-- Merge [Thaumic JEI](https://www.curseforge.com/minecraft/mc-mods/thaumic-jei) (?) - Either will be merged or rewritten
-
 ## Feature Requests
 - Golem blacklist and whitelist fails for certain types of blocks (not items), especially ones that are coded in the old way using metadata (like botanias living stone and living wood)
 - Requesting items from golems manually sometimes fails
@@ -17,7 +14,6 @@
 - Tainted Soil always changes back to dirt, even if it was originally sand or some such. I don’t know if this applies to other tainted blocks like tainted logs or not.
 - Taint can corrupt any mob that isn’t undead from what I know (apparently spellbats can be corrupted), so a tweak to ensure certain things can’t get tainted would be good.
 - Tainted Sheep should have their wool coloured purple. Wool placed down that gets tainted should also turn purple.
-- Allow Golems to activate Infusion Altar.
 
 ## Animations and Effects
 - Silverwood leaves don't produce particles like they do in older thaumcraft versions. (Might be intentional to reduce lag)
