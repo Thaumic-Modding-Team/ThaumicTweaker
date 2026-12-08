@@ -15,7 +15,6 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Firebat hitbox eye height
 - Fixed Flux Rifts not collapsing when completely being drained by machines and devices such as Void Siphons
 - Fixed Giant Taintacles spawning with reduced health
-- Fixed Hand Mirror not being able to be placed on pedestals
 - Fixed Hungry Chests not playing animation when eating items
 - Fixed Magical Hand Mirrors not being placeable on pedestals
 - Fixed Primal Crusher and all void tools re-equipping when repairing
@@ -177,7 +176,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 ---
 
 ## Incompatible/Superseded Addons
-These Thaumcraft addons are either not compatible with ThaumicTweaker or are not recommended because there are already similar features to them already included.
+These Thaumcraft addons (or other mods in general) are either not compatible with ThaumicTweaker or are not recommended because there are already similar features to them already included.
 
 - **Incompatible:**
   - [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches-forge) - Incompatible.
