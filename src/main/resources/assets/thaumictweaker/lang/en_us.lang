@@ -22,7 +22,7 @@ tooltip.thaumictweaker:scanning.info=Inventory Scanning available
 tooltip.thaumictweaker:scanning.desc=Hover over items with the\nThaumometer to scan.
 tooltip.thaumictweaker:scanning_available.no_aspects=Aspects not found.
 tooltip.thaumictweaker:scanning_available.true=Scanning Available
-tooltip.thaumictweaker:scanning_available.false=Has been scanned.
+tooltip.thaumictweaker:scanning_available.false=Already Scanned
 
 # GroovyScript
 # -- PECH TRADES
@@ -63,6 +63,14 @@ groovyscript.wiki.thaumictweaker.utils.addCollapsingRiftDrop=Adds an additional 
 
 # Subtiles
 subtitle.thaumictweaker.forbidden=Forbidden Knowledge (%s)
+subtitle.thaumictweaker.rift.STABLE=Stable
+subtitle.thaumictweaker.rift.UNSTABLE=Unstable
+subtitle.thaumictweaker.rift.VERY_UNSTABLE=Very Unstable
+subtitle.thaumictweaker.rift.VERY_STABLE=Very Stable
+subtitle.thaumictweaker.rift.size=Size:
+subtitle.thaumictweaker.rift.stability=Stability:
+subtitle.thaumictweaker.scanning.false=Already Scanned
+subtitle.thaumictweaker.scanning.true=Scanning Available
 
 # -- THAUMCRAFT - ALCHEMY
 research.ALUMENTUM.title.subtitle=Mystical Energy Source
