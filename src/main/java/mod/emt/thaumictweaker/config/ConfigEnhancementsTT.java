@@ -55,6 +55,9 @@ public class ConfigEnhancementsTT {
     @Config.Name("Inventory Scanning")
     public static InventoryScanningCategory inventoryScanning = new InventoryScanningCategory();
 
+    @Config.Name("Research Page Navigation")
+    public static ResearchPageNavigationCategory researchPageNavigation = new ResearchPageNavigationCategory();
+
     @Config.Name("Suppress Creative Warp Events")
     @Config.Comment("Suppresses Warp Events for players in Creative mode.")
     public static boolean suppressCreativeWarpEvents = true;
@@ -86,6 +89,16 @@ public class ConfigEnhancementsTT {
         @Config.Name("Scan Time")
         @Config.Comment("The amount of time, in ticks, it takes to scan an item with inventory scanning.")
         public int timeToScan = 30;
+    }
+
+    public static class ResearchPageNavigationCategory {
+        @Config.Name("Mouse Wheel Page Navigation")
+        @Config.Comment("Allows scrolling the mouse wheel up and down to turn research and recipe pages.")
+        public boolean enableMouseWheelNavigation = true;
+
+        @Config.Name("Right-Click to Exit")
+        @Config.Comment("Allows right-clicking to exit research pages or close overlays.")
+        public boolean enableRightClickExit = true;
     }
 
     static {
