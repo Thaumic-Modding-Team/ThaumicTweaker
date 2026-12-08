@@ -24,7 +24,7 @@ public abstract class BlockHungryChestMixin extends BlockContainer {
         super(material);
     }
 
-    @Inject(method = "onEntityCollision", at = @At("HEAD"))
+    @Inject(method = "onEntityCollision", at = @At("HEAD"), remap = true)
     public void onEntityCollisionClientMixin(World world, BlockPos pos, IBlockState state, Entity entity, CallbackInfo ci) {
         if (!world.isRemote || !(entity instanceof EntityItem) || entity.isDead) {
             return;
@@ -43,7 +43,8 @@ public abstract class BlockHungryChestMixin extends BlockContainer {
                     target = "Lnet/minecraft/entity/Entity;playSound(Lnet/minecraft/util/SoundEvent;FF)V",
                     shift = At.Shift.AFTER
             ),
-            require = 1
+            require = 1,
+            remap = true
     )
     public void onEntityCollisionServerMixin(World world, BlockPos pos, IBlockState state, Entity entity, CallbackInfo ci) {
         if (!world.isRemote) {
