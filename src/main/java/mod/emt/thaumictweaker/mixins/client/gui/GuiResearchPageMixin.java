@@ -4,6 +4,8 @@ import mod.emt.thaumictweaker.config.ConfigEnhancementsTT;
 import mod.emt.thaumictweaker.config.ConfigWussModeTT;
 import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.util.ResourceLocation;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 import org.lwjgl.input.Keyboard;
 import org.lwjgl.input.Mouse;
 import org.spongepowered.asm.mixin.Mixin;
@@ -17,6 +19,7 @@ import thaumcraft.common.lib.SoundsTC;
 import java.io.IOException;
 import java.util.Arrays;
 
+@SideOnly(Side.CLIENT)
 @Mixin(value = GuiResearchPage.class, remap = false)
 public abstract class GuiResearchPageMixin extends GuiScreen {
     @Shadow boolean hasAllRequisites;
@@ -123,7 +126,7 @@ public abstract class GuiResearchPageMixin extends GuiScreen {
             return;
         }
 
-        if(wheel > 0) {
+        if (wheel < 0) {
             this.nextPage();
         } else {
             this.prevPage();
