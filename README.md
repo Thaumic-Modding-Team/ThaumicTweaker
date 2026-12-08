@@ -101,6 +101,8 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
   - Ancient Curiosity, Arcane Curiosity, and Preserved Curiosity can be obtained from Pech trades
   - Eldritch Curiosity drops from Eldritch Guardians
   - Twisted Curiosity drops from Giant Taint Seeds
+- **Eldritch Crab Tweaks:**
+  - Prevent fall damage from being taken
 - **Flux Phage Tweaks:**
   - Blacklist entities that can be infected with and spread Flux Phage
 - **Flux Pollution Tweaks:**
