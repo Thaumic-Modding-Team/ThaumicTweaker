@@ -54,7 +54,7 @@ public class FirstPersonModelHandler {
         boolean isThaumometerMainhand = !mainHand.isEmpty() && mainHand.getItem() instanceof ItemThaumometer;
         boolean isThaumometerOffhand = !offHand.isEmpty() && offHand.getItem() instanceof ItemThaumometer;
         boolean isThaumometerStack = !stack.isEmpty() && stack.getItem() instanceof ItemThaumometer;
-        boolean renderThaumometer = isThaumometerMainhand || isThaumometerOffhand || isThaumometerStack;
+        boolean renderThaumometer = isThaumometerStack || isThaumometerOffhand;
 
         if (!renderThaumometer) {
             return;
