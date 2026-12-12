@@ -35,6 +35,8 @@ public class ConfigTweaksTT {
     public static FuriousZombieCategory furious_zombie = new FuriousZombieCategory();
     @Config.Name("Golem Tweaks")
     public static GolemTweaksCategory golem_tweaks = new GolemTweaksCategory();
+    @Config.Name("Infusion Altar Tweaks")
+    public static InfusionAltarCategory infusion_altar = new InfusionAltarCategory();
     @Config.Name("Infusion Enchantment Tweaks")
     public static InfusionEnchantmentCategory infusion_enchantments = new InfusionEnchantmentCategory();
     @Config.Name("Miscellaneous Tweaks")
@@ -204,6 +206,10 @@ public class ConfigTweaksTT {
         public GolemMaterialCategory matThaumium = new GolemMaterialCategory(24, 10, 4, "thaumcraft:plate:2");
         @Config.Name("Material: Void Metal")
         public GolemMaterialCategory matVoid = new GolemMaterialCategory(20, 6, 4, "thaumcraft:plate:3");
+    }
+
+    public static class InfusionAltarCategory {
+
     }
 
     public static class InfusionEnchantmentCategory {

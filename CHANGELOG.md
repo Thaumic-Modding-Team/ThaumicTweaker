@@ -1,4 +1,10 @@
 # Changelog ThaumicTweaker
+## 1.3.8
+### Fixed
+- Fixed crash with Expanded Events version 1.3.5+
+
+---
+
 ## 1.3.7
 ### Added
 - Added a new tweak to have an enhanced first person based on Thaumcraft 4 for the Thaumometer

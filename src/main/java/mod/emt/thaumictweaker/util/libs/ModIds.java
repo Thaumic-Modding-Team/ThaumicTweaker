@@ -50,7 +50,7 @@ public enum ModIds {
     }
 
     public static class ConstVersions {
-        public static final String expanded_events = "1.3.4";
+        public static final String expanded_events = "1.3.5";
         public static final String thaumic_wonders = "2.0.0";
     }
 }
