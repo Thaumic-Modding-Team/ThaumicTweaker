@@ -24,7 +24,8 @@ public class ThaumicTweaker {
     public static final String MC_VERSION = "[1.12.2]";
     public static final String DEPENDENCIES = "required-after:thaumcraft" +
             ";required-after:mixinbooter@[10.2,)" +
-            ";required-after:configanytime@[3.0,)";
+            ";required-after:configanytime@[3.0,)" +
+            ";required-after:thaumicapi@[1.3.0,)";
 
     public static final String CLIENT_PROXY = "mod.emt." + MOD_ID + ".proxy.ClientProxy";
     public static final String COMMON_PROXY = "mod.emt." + MOD_ID + ".proxy.CommonProxy";

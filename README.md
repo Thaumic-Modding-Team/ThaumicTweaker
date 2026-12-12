@@ -117,6 +117,8 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
   - Change golem material stats such as armor, health, damage, and crafting material
 - **Liquid Death Tweaks:**
   - Increase or decrease the amount of damage done by Liquid Death
+- **Infusion Altar Tweaks:**
+  - Define new Infusion Altar augment blocks to modify crafting speed and essentia cost
 - **Infusion Enchantment Tweaks:**
   - Adjust the chance Refining infusion will drop ore clusters
   - Allow the Refining infusion cluster drop chance to be affected by Fortune

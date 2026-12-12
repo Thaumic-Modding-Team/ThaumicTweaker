@@ -1,6 +1,7 @@
 package mod.emt.thaumictweaker.util.libs;
 
 import com.google.common.collect.ImmutableMap;
+import com.invadermonky.thaumicapi.api.ThaumicAPI;
 import mod.emt.thaumictweaker.config.ConfigOverhaulsTT;
 import mod.emt.thaumictweaker.config.ConfigTweaksTT;
 import mod.emt.thaumictweaker.util.helpers.LogHelper;
@@ -92,6 +93,7 @@ public class ModTags {
         parseChampionMobWhitelist();
         parseChampionBiomeModifiers();
         parseFluxPhageBlacklist();
+        parseInfusionAltarAugments();
         parseSoundingColorOverrides();
     }
 
@@ -196,6 +198,27 @@ public class ModTags {
             EntityEntry entry = ForgeRegistries.ENTITIES.getValue(loc);
             if(entry != null && entry.getRegistryName() != null) {
                 VIS_EXHAUST_BLACKLIST.add(entry.getRegistryName());
+            }
+        }
+    }
+
+    private static void parseInfusionAltarAugments() {
+        Pattern pattern = Pattern.compile("^(.+)=(-?\\d*\\.?\\d*);(-?\\d+)$");
+        for(String str : ConfigTweaksTT.infusion_altar.altarAugments) {
+            try {
+                Matcher matcher = pattern.matcher(str);
+                if(matcher.find()) {
+                    Block block = ForgeRegistries.BLOCKS.getValue(new ResourceLocation(matcher.group(1)));
+                    float costMod = Float.parseFloat(matcher.group(2));
+                    int speedMod = Integer.parseInt(matcher.group(3));
+                    if(block != null && block != Blocks.AIR) {
+                        ThaumicAPI.addInfusionAugmentBlock(block, speedMod, costMod);
+                    }
+                } else {
+                    throw new IllegalArgumentException();
+                }
+            } catch (Exception e) {
+                LogHelper.error("Unable to parse Infusion Altar Augment config: " + str);
             }
         }
     }

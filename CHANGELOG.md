@@ -1,5 +1,9 @@
 # Changelog ThaumicTweaker
 ## 1.3.8
+### Added
+- Added tweak for adding new Infusion Altar augment blocks to adjust crafting speed and essentia cost
+### Changed
+- ThaumicTweaker now requires ThaumicAPI for some of its features
 ### Fixed
 - Fixed crash with Expanded Events version 1.3.5+
 

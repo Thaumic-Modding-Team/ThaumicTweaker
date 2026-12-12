@@ -209,7 +209,20 @@ public class ConfigTweaksTT {
     }
 
     public static class InfusionAltarCategory {
-
+        @Config.RequiresMcRestart
+        @Config.Name("Infusion Altar Augments")
+        @Config.Comment({
+                "Defines new Infusion Altar Augments (the stones below the infusion pillars) and their associated",
+                "crafting speed and cost adjustments.",
+                " Format: blockId=costMod;speedMod",
+                "  blockId - The block registry name",
+                "  costMod - The crafting cost modifier. Total essentia cost cannot be less than 50% of recipe total.",
+                "  speedMod - The crafting speed modifier, in ticks",
+                " Examples:",
+                "  thaumcraft:matrix_cost=0.01;-1",
+                "  thaumcraft:matrix_speed=-0.02;1"
+        })
+        public String[] altarAugments = new String[] {};
     }
 
     public static class InfusionEnchantmentCategory {
