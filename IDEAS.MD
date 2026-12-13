@@ -14,6 +14,7 @@
 - Tainted Soil always changes back to dirt, even if it was originally sand or some such. I don’t know if this applies to other tainted blocks like tainted logs or not.
 - Taint can corrupt any mob that isn’t undead from what I know (apparently spellbats can be corrupted), so a tweak to ensure certain things can’t get tainted would be good.
 - Tainted Sheep should have their wool coloured purple. Wool placed down that gets tainted should also turn purple.
+- Configuration registry for infusion stabilizers
 
 ## Animations and Effects
 - Silverwood leaves don't produce particles like they do in older thaumcraft versions. (Might be intentional to reduce lag)
