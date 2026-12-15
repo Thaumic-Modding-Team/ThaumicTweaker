@@ -1,4 +1,8 @@
 # Changelog ThaumicTweaker
+## 1.3.9
+### Added
+- Added fixes to the Crimson Preator, he will now always spawn as a champion and properly generate a name
+---
 ## 1.3.8
 ### Added
 - Added tweak for adding new Infusion Altar augment blocks to adjust crafting speed and essentia cost

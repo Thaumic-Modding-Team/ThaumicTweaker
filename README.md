@@ -12,6 +12,8 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed the Analyze theorycraft card not appearing in the research minigame despite being registered
 - Fixed Boots of the Traveler and Cloud Ring screen shake and damage sound when taking zero fall damage
 - Fixed Champions potentially having the wrong name in servers
+- Fixed Crimson Praetor not always spawning as a champion.
+- Fixed Crimson Praetor not having a generated name.
 - Fixed Exchange effect not working with modded caster's gauntlets
 - Fixed Firebat hitbox eye height
 - Fixed Flux Rifts not collapsing when completely being drained by machines and devices such as Void Siphons
