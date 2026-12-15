@@ -19,6 +19,8 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Flux Rifts not collapsing when completely being drained by machines and devices such as Void Siphons
 - Fixed Giant Taintacle not displaying its champion modifier on the boss bar
 - Fixed Giant Taintacles spawning with reduced health
+- Fixed Greater Crimson Portal's boss bar not working properly
+- Fixed Greater Crimson Portal losing its immunity before it spawns the Crimson Preator
 - Fixed Hungry Chests not playing animation when eating items
 - Fixed Magical Hand Mirrors not being placeable on pedestals
 - Fixed Primal Crusher and all void tools re-equipping when repairing
