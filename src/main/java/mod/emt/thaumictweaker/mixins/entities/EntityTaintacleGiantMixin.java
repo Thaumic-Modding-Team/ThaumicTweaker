@@ -3,16 +3,46 @@ package mod.emt.thaumictweaker.mixins.entities;
 import net.minecraft.entity.SharedMonsterAttributes;
 import net.minecraft.entity.ai.attributes.IAttributeInstance;
 import net.minecraft.entity.monster.EntityMob;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.world.BossInfoServer;
+import net.minecraft.world.World;
+import org.jetbrains.annotations.NotNull;
+import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import thaumcraft.api.ThaumcraftApiHelper;
 import thaumcraft.common.entities.monster.boss.EntityTaintacleGiant;
 import thaumcraft.common.entities.monster.mods.ChampionModifier;
+import thaumcraft.common.entities.monster.tainted.EntityTaintacle;
 import thaumcraft.common.lib.utils.EntityUtils;
 
 @Mixin(value = EntityTaintacleGiant.class, remap = false)
-public class EntityTaintacleGiantMixin {
+public class EntityTaintacleGiantMixin extends EntityTaintacle {
+    @Shadow
+    @Final
+    protected BossInfoServer bossInfo;
+
+    public EntityTaintacleGiantMixin(World world) {
+        super(world);
+    }
+
+    @Override
+    public void setCustomNameTag(@NotNull String name) {
+        super.setCustomNameTag(name);
+
+        if (this.bossInfo != null) {
+            this.bossInfo.setName(this.getDisplayName());
+        }
+    }
+
+    @Override
+    public void readEntityFromNBT(@NotNull NBTTagCompound nbt) {
+        super.readEntityFromNBT(nbt);
+        this.bossInfo.setName(this.getDisplayName());
+    }
+
     @Redirect(
             method = "onInitialSpawn",
             at = @At(

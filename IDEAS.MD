@@ -8,7 +8,6 @@
 ### High Priority Fixes
 - Static fields (from Eldritch Warden and Curse Focus Effect) last extremely long due to a specific check in `BlockEffect`. Should be changed to 10-20 seconds.
 - Greater Crimson Portal's boss bar is bugged.
-- Giant Taintacle's boss bar should also show the champion name.
 
 ## Feature Requests
 - Golem blacklist and whitelist fails for certain types of blocks (not items), especially ones that are coded in the old way using metadata (like botanias living stone and living wood)

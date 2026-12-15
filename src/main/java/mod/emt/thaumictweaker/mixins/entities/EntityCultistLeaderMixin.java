@@ -16,8 +16,8 @@ import thaumcraft.common.entities.monster.boss.EntityThaumcraftBoss;
 import thaumcraft.common.lib.utils.EntityUtils;
 
 @Mixin(value = EntityCultistLeader.class, remap = false)
-public abstract class EntityCultistLeaderBossMixin extends EntityThaumcraftBoss {
-    public EntityCultistLeaderBossMixin(World worldIn) {
+public abstract class EntityCultistLeaderMixin extends EntityThaumcraftBoss {
+    public EntityCultistLeaderMixin(World worldIn) {
         super(worldIn);
     }
 

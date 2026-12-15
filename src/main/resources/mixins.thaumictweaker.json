@@ -15,7 +15,7 @@
     "containers.ContainerResearchTableMixin",
     "effects.PotionInfectiousVisExhaustMixin",
     "entities.ChampionMobWardedMixin",
-    "entities.EntityCultistLeaderBossMixin",
+    "entities.EntityCultistLeaderMixin",
     "entities.EntityEldritchCrabMixin",
     "entities.EntityEldritchGuardianMixin",
     "entities.EntityEldritchWardenMixin",

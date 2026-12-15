@@ -17,6 +17,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Exchange effect not working with modded caster's gauntlets
 - Fixed Firebat hitbox eye height
 - Fixed Flux Rifts not collapsing when completely being drained by machines and devices such as Void Siphons
+- Fixed Giant Taintacle not displaying its champion modifier on the boss bar
 - Fixed Giant Taintacles spawning with reduced health
 - Fixed Hungry Chests not playing animation when eating items
 - Fixed Magical Hand Mirrors not being placeable on pedestals
