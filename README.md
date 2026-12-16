@@ -28,6 +28,9 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
 - Fixed Void Metal Tools not having `Lesser Sapping` on their tooltips
 
+### Thaumic Augmentation
+- Fixed a rare crash when the Eldritch Warden spawns.
+
 ---
 
 ## Enhancements
