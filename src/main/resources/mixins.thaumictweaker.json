@@ -10,6 +10,7 @@
     "blocks.BlockCrucibleMixin",
     "blocks.BlockFluidDeathMixin",
     "blocks.BlockHungryChestMixin",
+    "blocks.BlockJarMixin",
     "blocks.BlockLeavesTCMixin",
     "blocks.BlockPedestalMixin",
     "blocks.BlockStonePorousMixin",
@@ -71,6 +72,7 @@
     "research.theorycraft.CardAnalyzeMixin",
     "tiles.TileCrucibleMixin",
     "tiles.TileHungryChestMixin",
+    "tiles.TileJarBrainMixin",
     "tiles.TileMirrorEssentiaMixin",
     "tiles.TileMirrorMixin",
     "tiles.TileResearchTableMixin",
@@ -81,6 +83,7 @@
   "client": [
     "client.ParticleEngineMixin",
     "client.RenderEventHandlerMixin",
+    "client.TileJarRendererMixin",
     "client.gui.GuiResearchBrowserMixin",
     "client.gui.GuiResearchPageMixin",
     "network.PacketFXScanSourceMixin"

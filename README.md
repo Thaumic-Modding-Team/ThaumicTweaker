@@ -100,6 +100,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
   - Modify the Vis Discount granted by the Apprentice's Ring
 - **Brain in a Jar Tweaks:**
   - Liquid experience can now be inserted/extracted from the Brain in a Jar
+  - Add new animations based on Thaumcraft 3
 - **Champion Mob Tweaks:**
   - Add unimplemented Thaumcraft Champion mob content
   - Define what mobs can become champions as well as the chance specific mobs can become champions
