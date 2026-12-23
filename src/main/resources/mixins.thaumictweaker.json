@@ -79,6 +79,7 @@
   ],
   "server": [],
   "client": [
+    "client.ParticleEngineMixin",
     "client.RenderEventHandlerMixin",
     "client.gui.GuiResearchBrowserMixin",
     "client.gui.GuiResearchPageMixin",
