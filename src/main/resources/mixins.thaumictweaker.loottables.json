@@ -8,10 +8,12 @@
   "compatibilityLevel": "JAVA_8" ,
   "mixins": [
     "boss.EntityCultistLeaderMixin" ,
+    "boss.EntityCultistPortalGreaterMixin" ,
     "boss.EntityEldritchGolemMixin" ,
     "boss.EntityEldritchWardenMixin" ,
     "boss.EntityTaintacleGiantMixin" ,
     "boss.EntityThaumcraftBossMixin" ,
+    "cult.EntityCultistPortalLesserMixin" ,
     "mobs.EntityEldritchCrabMixin" ,
     "mobs.EntityEldritchGuardianMixin" ,
     "mobs.EntityFireBatMixin" ,

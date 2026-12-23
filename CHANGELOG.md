@@ -6,6 +6,7 @@
 - Added fix for the Great Crimson Portal to only start losing health after the Crimson Praetor gets spawned
 - Added fix for the Giant Taintacle to display its champion modifier on the boss bar
 - Added fix for a rare crash involving the Eldritch Warden spawn (Thaumic Augmentation)
+- Added loot table support for both portal entities.
 ---
 ## 1.3.8
 ### Added

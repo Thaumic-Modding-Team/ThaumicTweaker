@@ -9,7 +9,6 @@ import thaumcraft.common.entities.monster.tainted.EntityTaintacle;
 
 @Mixin(value = EntityTaintacleGiant.class, remap = false)
 public abstract class EntityTaintacleGiantMixin extends EntityTaintacle {
-
     public EntityTaintacleGiantMixin(World par1World) {
         super(par1World);
     }

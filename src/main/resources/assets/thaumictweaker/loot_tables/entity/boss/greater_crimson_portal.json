@@ -1,0 +1,16 @@
+{
+  "type": "entity",
+  "pools": [
+    {
+      "name": "pearl",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "thaumcraft:primordial_pearl",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

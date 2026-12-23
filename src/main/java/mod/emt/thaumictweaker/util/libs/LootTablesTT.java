@@ -7,8 +7,6 @@ import net.minecraft.world.storage.loot.LootTableList;
 public class LootTablesTT {
     //Entities that don't get loot tables
     //  Brainy Zombie - it's just a zombie with a brain drop
-    //  Crimson Portal (Lesser) - better to add drops with the event
-    //  Crimson Portal (Greater) - same as Crimson Portal
     //  Cultists - already have a designated loot table
     //  Giant Taintacle - requires custom drop logic for the prim pearl
     //  Mind Spider - 1 hp illusion mob
@@ -24,12 +22,14 @@ public class LootTablesTT {
     public static final ResourceLocation CRIMSON_PRAETOR = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/boss/crimson_praetor"));
     public static final ResourceLocation ELDRITCH_GOLEM = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/boss/eldritch_golem"));
     public static final ResourceLocation ELDRITCH_WARDEN = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/boss/eldritch_warden"));
+    public static final ResourceLocation GREATER_CRIMSON_PORTAL = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/boss/greater_crimson_portal"));
 
     //Mobs
     public static final ResourceLocation ELDRITCH_CRAB = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/eldritch_crab"));
     public static final ResourceLocation ELDRITCH_GUARDIAN = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/eldritch_guardian"));
     public static final ResourceLocation FIREBAT = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/firebat"));
     public static final ResourceLocation FURIOUS_ZOMBIE = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/furious_zombie"));
+    public static final ResourceLocation LESSER_CRIMSON_PORTAL = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/lesser_crimson_portal"));
     public static final ResourceLocation MIND_SPIDER = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/mind_spider"));
     public static final ResourceLocation SHAMBLING_HUSK = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/shambling_husk"));
     public static final ResourceLocation TAINT_CRAWLER = LootTableList.register(new ResourceLocation(ThaumicTweaker.MOD_ID, "entity/taint_crawler"));
