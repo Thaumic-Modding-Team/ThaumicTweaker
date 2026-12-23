@@ -6,6 +6,7 @@
 - Added fix for the Giant Taintacle to display its champion modifier on the boss bar
 - Added fix for a rare crash involving the Eldritch Warden spawn (Thaumic Augmentation)
 - Added fix to prevent random leaves block decay on Thaumcraft trees
+- Restored missing particles on Silverwood Leaves
 - Added loot table support for both portal entities
 ---
 ## 1.3.8

@@ -1,16 +1,21 @@
 package mod.emt.thaumictweaker.mixins.blocks;
 
+import mod.emt.thaumictweaker.client.fx.FXSilverwoodSparkle;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockLeaves;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
+import org.jetbrains.annotations.NotNull;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import thaumcraft.api.blocks.BlocksTC;
+import thaumcraft.client.fx.ParticleEngine;
 import thaumcraft.common.blocks.world.plants.BlockLeavesTC;
 
 import java.util.Random;
@@ -86,6 +91,20 @@ public abstract class BlockLeavesTCMixin extends BlockLeaves {
         } else {
             dropBlockAsItem(worldIn, pos, worldIn.getBlockState(pos), 0);
             worldIn.setBlockToAir(pos);
+        }
+    }
+
+    @Override
+    @SideOnly(Side.CLIENT)
+    public void randomDisplayTick(@NotNull IBlockState state, @NotNull World world, @NotNull BlockPos pos, @NotNull Random rand) {
+        super.randomDisplayTick(state, world, pos, rand);
+
+        if (state.getBlock() == BlocksTC.leafSilverwood && rand.nextInt(10) == 0) {
+            double x = pos.getX() + 0.5F + rand.nextFloat() - rand.nextFloat();
+            double y = pos.getY() + 0.5F + rand.nextFloat() - rand.nextFloat();
+            double z = pos.getZ() + 0.5F + rand.nextFloat() - rand.nextFloat();
+            FXSilverwoodSparkle fx = new FXSilverwoodSparkle(world, x, y, z);
+            ParticleEngine.addEffect(world, fx);
         }
     }
 }

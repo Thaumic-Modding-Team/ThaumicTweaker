@@ -22,6 +22,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Greater Crimson Portal's boss bar not working properly
 - Fixed Hungry Chests not playing animation when eating items
 - Fixed Magical Hand Mirrors not being placeable on pedestals
+- Fixed and restored missing particles on Silverwood Leaves
 - Fixed Primal Crusher and all void tools re-equipping when repairing
 - Fixed Thaumometer displaying particles when stored in first hotbar slot
 - Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
