@@ -1,0 +1,87 @@
+package mod.emt.thaumictweaker.mixins.blocks;
+
+import net.minecraft.block.Block;
+import net.minecraft.block.BlockLeaves;
+import net.minecraft.block.state.IBlockState;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
+import org.jetbrains.annotations.NotNull;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
+import thaumcraft.api.blocks.BlocksTC;
+import thaumcraft.common.blocks.world.plants.BlockLeavesTC;
+
+import java.util.Random;
+
+@Mixin(value = BlockLeavesTC.class, remap = false)
+public abstract class BlockLeavesTCMixin extends BlockLeaves {
+    @Unique
+    private int[] thaumicTweaker$surroundings;
+
+    @Override
+    public void updateTick(World world, @NotNull BlockPos pos, @NotNull IBlockState state, @NotNull Random rand) {
+        if (world.isRemote || !state.getValue(CHECK_DECAY) || !state.getValue(DECAYABLE)) return;
+        final int radius = state.getBlock() == BlocksTC.leafGreatwood ? 8 : 4;
+        if (!world.isAreaLoaded(pos, 1) || !world.isAreaLoaded(pos, radius + 2)) return;
+
+        final int size = radius * 2 + 1;
+        final int sizeSq = size * size;
+
+        if (thaumicTweaker$surroundings == null || thaumicTweaker$surroundings.length != size * size * size) {
+            thaumicTweaker$surroundings = new int[size * size * size];
+        }
+
+        final int x = pos.getX();
+        final int y = pos.getY();
+        final int z = pos.getZ();
+        BlockPos.MutableBlockPos mutable = new BlockPos.MutableBlockPos();
+
+        for (int dx = -radius; dx <= radius; dx++) {
+            for (int dy = -radius; dy <= radius; dy++) {
+                for (int dz = -radius; dz <= radius; dz++) {
+                    IBlockState s = world.getBlockState(mutable.setPos(x + dx, y + dy, z + dz));
+                    Block b = s.getBlock();
+                    int idx = (dx + radius) * sizeSq + (dy + radius) * size + (dz + radius);
+
+                    if (b.canSustainLeaves(s, world, mutable)) thaumicTweaker$surroundings[idx] = 0;
+                    else if (b.isLeaves(s, world, mutable)) thaumicTweaker$surroundings[idx] = -2;
+                    else thaumicTweaker$surroundings[idx] = -1;
+                }
+            }
+        }
+
+        for (int dist = 1; dist <= radius; dist++) {
+            for (int dx = -radius; dx <= radius; dx++) {
+                for (int dy = -radius; dy <= radius; dy++) {
+                    for (int dz = -radius; dz <= radius; dz++) {
+                        int idx = (dx + radius) * sizeSq + (dy + radius) * size + (dz + radius);
+
+                        if (thaumicTweaker$surroundings[idx] != dist - 1) continue;
+                        if (dx > -radius && thaumicTweaker$surroundings[idx - sizeSq] == -2)
+                            thaumicTweaker$surroundings[idx - sizeSq] = dist;
+                        if (dx < radius && thaumicTweaker$surroundings[idx + sizeSq] == -2)
+                            thaumicTweaker$surroundings[idx + sizeSq] = dist;
+                        if (dy > -radius && thaumicTweaker$surroundings[idx - size] == -2)
+                            thaumicTweaker$surroundings[idx - size] = dist;
+                        if (dy < radius && thaumicTweaker$surroundings[idx + size] == -2)
+                            thaumicTweaker$surroundings[idx + size] = dist;
+                        if (dz > -radius && thaumicTweaker$surroundings[idx - 1] == -2)
+                            thaumicTweaker$surroundings[idx - 1] = dist;
+                        if (dz < radius && thaumicTweaker$surroundings[idx + 1] == -2)
+                            thaumicTweaker$surroundings[idx + 1] = dist;
+                    }
+                }
+            }
+        }
+
+        int centerIdx = radius * sizeSq + radius * size + radius;
+        int distance = thaumicTweaker$surroundings[centerIdx];
+
+        if (distance >= 0) {
+            world.setBlockState(pos, state.withProperty(CHECK_DECAY, false), 4);
+        } else {
+            dropBlockAsItem(world, pos, world.getBlockState(pos), 0);
+            world.setBlockToAir(pos);
+        }
+    }
+}

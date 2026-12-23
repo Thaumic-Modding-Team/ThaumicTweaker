@@ -5,7 +5,8 @@
 - Added fix for the Greater Crimson Portal's boss bar to work properly
 - Added fix for the Giant Taintacle to display its champion modifier on the boss bar
 - Added fix for a rare crash involving the Eldritch Warden spawn (Thaumic Augmentation)
-- Added loot table support for both portal entities.
+- Added fix to prevent random leaves block decay on Thaumcraft trees
+- Added loot table support for both portal entities
 ---
 ## 1.3.8
 ### Added

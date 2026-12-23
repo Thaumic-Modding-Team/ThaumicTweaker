@@ -25,6 +25,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Primal Crusher and all void tools re-equipping when repairing
 - Fixed Thaumometer displaying particles when stored in first hotbar slot
 - Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
+- Fixed Thaumcraft leaves blocks randomly decaying on Thaumcraft trees
 - Fixed Void Metal Tools not having `Lesser Sapping` on their tooltips
 
 ### Thaumic Augmentation

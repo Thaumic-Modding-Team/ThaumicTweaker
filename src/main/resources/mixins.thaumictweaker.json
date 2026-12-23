@@ -10,6 +10,7 @@
     "blocks.BlockCrucibleMixin",
     "blocks.BlockFluidDeathMixin",
     "blocks.BlockHungryChestMixin",
+    "blocks.BlockLeavesTCMixin",
     "blocks.BlockPedestalMixin",
     "blocks.BlockStonePorousMixin",
     "containers.ContainerResearchTableMixin",
