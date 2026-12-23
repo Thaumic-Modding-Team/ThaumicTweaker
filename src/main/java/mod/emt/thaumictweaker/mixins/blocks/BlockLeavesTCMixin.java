@@ -5,9 +5,11 @@ import net.minecraft.block.BlockLeaves;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
-import org.jetbrains.annotations.NotNull;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import thaumcraft.api.blocks.BlocksTC;
 import thaumcraft.common.blocks.world.plants.BlockLeavesTC;
 
@@ -18,16 +20,18 @@ public abstract class BlockLeavesTCMixin extends BlockLeaves {
     @Unique
     private int[] thaumicTweaker$surroundings;
 
-    @Override
-    public void updateTick(World world, @NotNull BlockPos pos, @NotNull IBlockState state, @NotNull Random rand) {
-        if (world.isRemote || !state.getValue(CHECK_DECAY) || !state.getValue(DECAYABLE)) return;
-        final int radius = state.getBlock() == BlocksTC.leafGreatwood ? 8 : 4;
-        if (!world.isAreaLoaded(pos, 1) || !world.isAreaLoaded(pos, radius + 2)) return;
+    @Inject(method = "updateTick", at = @At("HEAD"), cancellable = true, remap = true)
+    private void thaumicTweaker$updateTick(World worldIn, BlockPos pos, IBlockState state, Random rand, CallbackInfo ci) {
+        if (state.getBlock() != BlocksTC.leafGreatwood) return;
+        ci.cancel();
+        if (worldIn.isRemote || !state.getValue(CHECK_DECAY) || !state.getValue(DECAYABLE)) return;
+        final int radius = 8;
+        if (!worldIn.isAreaLoaded(pos, 1) || !worldIn.isAreaLoaded(pos, radius + 2)) return;
 
         final int size = radius * 2 + 1;
         final int sizeSq = size * size;
 
-        if (thaumicTweaker$surroundings == null || thaumicTweaker$surroundings.length != size * size * size) {
+        if (thaumicTweaker$surroundings == null) {
             thaumicTweaker$surroundings = new int[size * size * size];
         }
 
@@ -39,12 +43,12 @@ public abstract class BlockLeavesTCMixin extends BlockLeaves {
         for (int dx = -radius; dx <= radius; dx++) {
             for (int dy = -radius; dy <= radius; dy++) {
                 for (int dz = -radius; dz <= radius; dz++) {
-                    IBlockState s = world.getBlockState(mutable.setPos(x + dx, y + dy, z + dz));
+                    IBlockState s = worldIn.getBlockState(mutable.setPos(x + dx, y + dy, z + dz));
                     Block b = s.getBlock();
                     int idx = (dx + radius) * sizeSq + (dy + radius) * size + (dz + radius);
 
-                    if (b.canSustainLeaves(s, world, mutable)) thaumicTweaker$surroundings[idx] = 0;
-                    else if (b.isLeaves(s, world, mutable)) thaumicTweaker$surroundings[idx] = -2;
+                    if (b.canSustainLeaves(s, worldIn, mutable)) thaumicTweaker$surroundings[idx] = 0;
+                    else if (b.isLeaves(s, worldIn, mutable)) thaumicTweaker$surroundings[idx] = -2;
                     else thaumicTweaker$surroundings[idx] = -1;
                 }
             }
@@ -78,10 +82,10 @@ public abstract class BlockLeavesTCMixin extends BlockLeaves {
         int distance = thaumicTweaker$surroundings[centerIdx];
 
         if (distance >= 0) {
-            world.setBlockState(pos, state.withProperty(CHECK_DECAY, false), 4);
+            worldIn.setBlockState(pos, state.withProperty(CHECK_DECAY, false), 4);
         } else {
-            dropBlockAsItem(world, pos, world.getBlockState(pos), 0);
-            world.setBlockToAir(pos);
+            dropBlockAsItem(worldIn, pos, worldIn.getBlockState(pos), 0);
+            worldIn.setBlockToAir(pos);
         }
     }
 }
