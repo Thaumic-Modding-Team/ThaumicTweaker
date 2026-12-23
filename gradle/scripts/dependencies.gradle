@@ -55,7 +55,7 @@ dependencies {
     // Thaumcraft, Baubles, and addons
     implementation rfg.deobf("curse.maven:thaumcraft-223628:2629023")
     implementation rfg.deobf('curse.maven:baubles-227083:2518667')
-    implementation rfg.deobf('curse.maven:thaumicapi-1533287:10197298')
+    implementation rfg.deobf('curse.maven:thaumicapi-1533287:10506370')
 
     // Thaumcraft Addons
     compileOnly rfg.deobf('curse.maven:thaumic-augmentation-319441:6047659')
