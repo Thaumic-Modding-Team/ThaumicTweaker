@@ -14,6 +14,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed Champions potentially having the wrong name in servers
 - Fixed Crimson Praetor not always spawning as a champion.
 - Fixed Crimson Praetor not having a generated name.
+- Fixed Eldritch Guardian fog effect completely removing the world's fog after it is no longer active
 - Fixed Exchange effect not working with modded caster's gauntlets
 - Fixed Firebat hitbox eye height
 - Fixed Flux Rifts not collapsing when completely being drained by machines and devices such as Void Siphons

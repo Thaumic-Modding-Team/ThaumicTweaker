@@ -79,6 +79,7 @@
   ],
   "server": [],
   "client": [
+    "client.RenderEventHandlerMixin",
     "client.gui.GuiResearchBrowserMixin",
     "client.gui.GuiResearchPageMixin",
     "network.PacketFXScanSourceMixin"

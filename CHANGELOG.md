@@ -6,6 +6,7 @@
 - Added fix for the Giant Taintacle to display its champion modifier on the boss bar
 - Added fix for a rare crash involving the Eldritch Warden spawn (Thaumic Augmentation)
 - Added fix to prevent random leaves block decay on Thaumcraft trees
+- Added fix to prevent the Eldritch Guardian fog effect from completely removing the world's fog after it is no longer active
 - Restored missing particles on Silverwood Leaves
 - Added loot table support for both portal entities
 ---
