@@ -7,9 +7,7 @@ import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Constant;
 import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.ModifyConstant;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import thaumcraft.common.entities.monster.boss.EntityCultistPortalGreater;
 
@@ -21,11 +19,6 @@ public abstract class EntityCultistPortalGreaterMixin extends EntityMob {
 
     public EntityCultistPortalGreaterMixin(World worldIn) {
         super(worldIn);
-    }
-
-    @ModifyConstant(method = "onUpdate", constant = @Constant(intValue = 12), remap = true)
-    private int modifyRegenerationStage(int original) {
-        return 13;
     }
 
     @Inject(method = "onUpdate", at = @At("TAIL"), remap = true)
