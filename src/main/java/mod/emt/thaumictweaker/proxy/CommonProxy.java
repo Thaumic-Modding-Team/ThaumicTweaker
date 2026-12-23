@@ -31,6 +31,7 @@ public class CommonProxy {
         if (ConfigTweaksTT.thaumometer.enhancedFirstPersonThaumometer) MinecraftForge.EVENT_BUS.register(new FirstPersonModelHandler());
         if (ConfigOverhaulsTT.championMobOverhaul) MinecraftForge.EVENT_BUS.register(new ChampionMobHandler());
         if (ConfigOverhaulsTT.runicShieldingOverhaul) MinecraftForge.EVENT_BUS.register(new RunicShieldingHandler());
+        if (ConfigEnhancementsTT.enableCrimsonPortalParticles) MinecraftForge.EVENT_BUS.register(new CrimsonPortalSpawnHandler());
     }
 
     public void init() {

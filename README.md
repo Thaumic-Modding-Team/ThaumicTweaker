@@ -102,6 +102,8 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - **Champion Mob Tweaks:**
   - Add unimplemented Thaumcraft Champion mob content
   - Define what mobs can become champions as well as the chance specific mobs can become champions
+- **Crimson Portal Tweaks:**
+  - Restore missing particles from Thaumcraft 5
 - **Crucible Tweaks:**
   - Add additional blocks that can heat the Crucible
   - Add tweak disabling right-click item smelting interaction

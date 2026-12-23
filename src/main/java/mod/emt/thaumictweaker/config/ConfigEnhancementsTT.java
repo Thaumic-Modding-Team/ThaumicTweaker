@@ -14,6 +14,10 @@ public class ConfigEnhancementsTT {
     @Config.Comment("Revamps the spell cast sounds of certain focus effects for better variety.")
     public static boolean enableFocusEffects = true;
 
+    @Config.Name("Enable Crimson Portal Particles")
+    @Config.Comment("Restores missing particles from Thaumcraft 5 to the Crimson Portals.")
+    public static boolean enableCrimsonPortalParticles = true;
+
     @Config.Name("Enable Goggled Armor")
     @Config.Comment("Allows the Goggles of Revealing to be attached to the Thaumium and Void Metal Helmets with infusion.")
     public static boolean enableGoggledArmor = true;

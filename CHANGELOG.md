@@ -8,6 +8,7 @@
 - Added fix to prevent random leaves block decay on Thaumcraft trees
 - Added fix to prevent the Eldritch Guardian fog effect from completely removing the world's fog after it is no longer active
 - Restored missing particles on Silverwood Leaves
+- Restored missing particles on Crimson Portals
 - Added loot table support for both portal entities
 ---
 ## 1.3.8
