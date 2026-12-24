@@ -400,6 +400,10 @@ public class ConfigTweaksTT {
         @Config.Comment("Allows the Research Table to use and consume items from nearby inventories for research. Table will search up to 3 blocks away from the Research Table for inventories.")
         public boolean researchTablePulling = false;
 
+        @Config.Name("Research Aid Particles")
+        @Config.Comment("Enables rune particles traveling from nearby research aids toward the Research Table.")
+        public boolean aidResearchparticles = true;
+
         @Config.RangeInt(min = 1, max = 12)
         @Config.Name("Research Aid Vertical Search Distance")
         @Config.Comment("Adjusts the vertical search area when the Research Table scans nearby blocks for Research Aids.")

@@ -13,6 +13,7 @@
     "blocks.BlockJarMixin",
     "blocks.BlockLeavesTCMixin",
     "blocks.BlockPedestalMixin",
+    "blocks.BlockResearchTableMixin",
     "blocks.BlockStonePorousMixin",
     "containers.ContainerResearchTableMixin",
     "effects.PotionInfectiousVisExhaustMixin",

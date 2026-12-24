@@ -2,6 +2,7 @@
 ## 1.3.9
 ### Added
 - Added new animations to Brain in a Jar, based on Thaumcraft 3
+- Added a new tweak to enable rune particles traveling from nearby research aid blocks toward the Research Table
 - Added fixes to the Crimson Preator, he will now always spawn as a champion and properly generate a name
 - Added fix for the Greater Crimson Portal's boss bar to work properly
 - Added fix for the Giant Taintacle to display its champion modifier on the boss bar

@@ -20,7 +20,6 @@
 - Configuration registry for infusion stabilizers
 
 ## Animations and Effects
-- Additionally, could research aid items placed in the world also be given a visual hint when they're accessible by a research table? Perhaps temphis runes floating around them, or maybe the enchanting table bookshelf runes particle effect?
 - Tweak Thaumometer third-person holding position and animation (latter only if possible/reasonable); make the Thaumometer slightly bigger and with the lens facing the player model, and perhaps make the holding arm stick out too.
 
 ## Research Changes

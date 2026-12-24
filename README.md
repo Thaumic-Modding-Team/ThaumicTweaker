@@ -150,6 +150,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - **Research Table Tweaks:**
   - Research table can use and consume items from nearby inventories for research
   - Increase the vertical search area when the Research Table looks for nearby research aids
+  - Enable rune particles traveling from nearby research aids toward the research table
 - **Thaumaturge's Robes Tweaks:**
   - Modify the Vis discount granted by each piece of armor
 - **Thaumometer Tweaks:**
