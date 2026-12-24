@@ -4,7 +4,9 @@
   "refmap": "mixins.thaumictweaker.refmap.json",
   "target": "@env(DEFAULT)",
   "minVersion": "0.8.5",
-  "mixinextras": {"minVersion": "0.5.0-beta.5"},
+  "mixinextras": {
+    "minVersion": "0.5.0-beta.5"
+  },
   "compatibilityLevel": "JAVA_8",
   "mixins": [
     "blocks.BlockCrucibleMixin",
@@ -47,6 +49,7 @@
     "focus.FocusMediumSpellbatMixin",
     "items.ItemBaublesMixin",
     "items.ItemCrimsonBladeMixin",
+    "items.ItemCurioMixin",
     "items.ItemCutlistRobeArmorMixin",
     "items.ItemElementalSwordMixin",
     "items.ItemFortressArmorMixin",
@@ -71,6 +74,7 @@
     "misc.ThaumcraftModMixin",
     "network.PacketSyncProgressToServerMixin",
     "research.ResearchTableDataMixin",
+    "research.ScanGenericMixin",
     "research.theorycraft.CardAnalyzeMixin",
     "research.theorycraft.CardRejectMixin",
     "tiles.TileCrucibleMixin",

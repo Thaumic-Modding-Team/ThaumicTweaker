@@ -26,9 +26,10 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - Fixed and restored missing particles on Silverwood Leaves
 - Fixed particles still emitting during the pause screen
 - Fixed Primal Crusher and all void tools re-equipping when repairing
-- Fixed Thaumometer displaying particles when stored in first hotbar slot
+- Fixed scanning and using curiosities not filtering useless research categories 
 - Fixed Sword of Zephyr being interrupted when durability is lost during its whirlwind ability
 - Fixed Thaumcraft leaves blocks randomly decaying on Thaumcraft trees
+- Fixed Thaumometer displaying particles when stored in first hotbar slot
 - Fixed Void Metal Tools not having `Lesser Sapping` on their tooltips
 
 ### Thaumic Augmentation
