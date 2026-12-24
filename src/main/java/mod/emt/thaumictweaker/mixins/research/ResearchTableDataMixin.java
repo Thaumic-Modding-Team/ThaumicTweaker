@@ -11,6 +11,11 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import thaumcraft.api.aspects.Aspect;
+import thaumcraft.api.aspects.AspectList;
+import thaumcraft.api.aspects.IEssentiaContainerItem;
+import thaumcraft.api.capabilities.ThaumcraftCapabilities;
 import thaumcraft.api.research.theorycraft.ResearchTableData;
 import thaumcraft.api.research.theorycraft.TheorycraftCard;
 import thaumcraft.api.research.theorycraft.TheorycraftManager;
@@ -97,6 +102,35 @@ public abstract class ResearchTableDataMixin {
                 return;
             } catch (Exception ignored) {
             }
+        }
+    }
+
+    @Inject(method = "generateCard", at = @At("RETURN"), cancellable = true)
+    private void thaumicTweaker$filterUndiscoveredAspects(String key, long seed, EntityPlayer player, CallbackInfoReturnable<TheorycraftCard> cir) {
+        if (!ConfigEnhancementsTT.theorycrafting.requireDiscoveredAspects || player == null) return;
+
+        TheorycraftCard card = cir.getReturnValue();
+        if (card == null) return;
+
+        try {
+            ItemStack[] items = card.getRequiredItems();
+            if (items == null) return;
+
+            for (ItemStack stack : items) {
+                if (stack == null || stack.isEmpty() || !(stack.getItem() instanceof IEssentiaContainerItem)) continue;
+
+                AspectList aspects = ((IEssentiaContainerItem) stack.getItem()).getAspects(stack);
+                if (aspects == null) continue;
+
+                for (Aspect aspect : aspects.getAspects()) {
+                    if (aspect != null && !ThaumcraftCapabilities.knowsResearchStrict(player, "!" + aspect.getTag())) {
+                        cir.setReturnValue(null);
+                        return;
+                    }
+                }
+            }
+        } catch (Exception ignored) {
+            cir.setReturnValue(null);
         }
     }
 

@@ -113,6 +113,10 @@ public class ConfigEnhancementsTT {
         @Config.Comment("Ensures that at least one theorycraft card does not require any items whenever an eligible item-free card is available.")
         public boolean guaranteeItemFreeCard = true;
 
+        @Config.Name("Require Discovered Aspects")
+        @Config.Comment("Prevents theorycraft cards from requiring vis crystals or essentia phials containing aspects that the player has not yet discovered through scanning.")
+        public boolean requireDiscoveredAspects = true;
+
         @Config.Name("Restore Unused Theorycraft Cards")
         @Config.Comment({"Restores the Draconic Studies and Find Truth cards back into the theorycrafting minigame.", "Dragonic Studies requires the Dragon Egg as a research aid to encounter."})
         public boolean restoreUnusedCards = true;

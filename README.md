@@ -64,6 +64,7 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
 - **Theorycrafting Enhancements:**
   - Ensure that at least one theorycraft card does not require any items whenever an eligible item-free card is available
   - Increase the likelihood of drawing theorycraft cards belonging to research categories with higher accumulated progress
+  - Prevent theorycraft cards from requiring vis crystals or essentia phials containing aspects that the player has not yet discovered through scanning
 
 ---
 
