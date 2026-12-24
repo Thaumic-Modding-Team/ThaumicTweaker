@@ -60,6 +60,9 @@ Tweaks for Thaumcraft 6. All the Thaumcraft tweaks a tweaker could want.
   - Allow right-clicking to exit research pages or close overlays
 - **Thaumometer Enhancements:**
   - Add inventory scanning support for Thaumometers
+- **Theorycrafting Enhancements:**
+  - Ensure that at least one theorycraft card does not require any items whenever an eligible item-free card is available
+  - Increase the likelihood of drawing theorycraft cards belonging to research categories with higher accumulated progress
 
 ---
 

@@ -109,9 +109,17 @@ public class ConfigEnhancementsTT {
     }
 
     public static class TheorycraftingCategory {
+        @Config.Name("Guarantee Item-Free Card")
+        @Config.Comment("Ensures that at least one theorycraft card does not require any items whenever an eligible item-free card is available.")
+        public boolean guaranteeItemFreeCard = true;
+
         @Config.Name("Restore Unused Theorycraft Cards")
         @Config.Comment({"Restores the Draconic Studies and Find Truth cards back into the theorycrafting minigame.", "Dragonic Studies requires the Dragon Egg as a research aid to encounter."})
         public boolean restoreUnusedCards = true;
+
+        @Config.Name("Weighted Research Categories")
+        @Config.Comment("Increases the likelihood of drawing theorycraft cards belonging to research categories with higher accumulated progress.")
+        public boolean weightResearchCategories = true;
     }
 
     static {
