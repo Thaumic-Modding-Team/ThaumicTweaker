@@ -402,7 +402,7 @@ public class ConfigTweaksTT {
 
         @Config.Name("Research Aid Particles")
         @Config.Comment("Enables rune particles traveling from nearby research aids toward the Research Table.")
-        public boolean aidResearchparticles = true;
+        public boolean aidResearchParticles = true;
 
         @Config.RangeInt(min = 1, max = 12)
         @Config.Name("Research Aid Vertical Search Distance")

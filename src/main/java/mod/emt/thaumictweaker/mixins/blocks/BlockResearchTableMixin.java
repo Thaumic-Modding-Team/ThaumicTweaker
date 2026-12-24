@@ -23,7 +23,7 @@ import java.util.Random;
 public abstract class BlockResearchTableMixin {
     @Inject(method = "randomDisplayTick", at = @At("TAIL"), remap = true)
     private void thaumicTweaker$researchAidParticles(IBlockState state, World world, BlockPos pos, Random rand, CallbackInfo ci) {
-        if (!ConfigTweaksTT.research_table.aidResearchparticles) {
+        if (!ConfigTweaksTT.research_table.aidResearchParticles) {
             return;
         }
 
