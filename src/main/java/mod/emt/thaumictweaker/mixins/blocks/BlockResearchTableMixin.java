@@ -6,6 +6,8 @@ import net.minecraft.block.state.IBlockState;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
@@ -21,6 +23,7 @@ import java.util.Random;
 
 @Mixin(value = BlockResearchTable.class, remap = false)
 public abstract class BlockResearchTableMixin {
+    @SideOnly(Side.CLIENT)
     @Inject(method = "randomDisplayTick", at = @At("TAIL"), remap = true)
     private void thaumicTweaker$researchAidParticles(IBlockState state, World world, BlockPos pos, Random rand, CallbackInfo ci) {
         if (!ConfigTweaksTT.research_table.aidResearchParticles) {

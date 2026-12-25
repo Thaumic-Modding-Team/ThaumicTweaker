@@ -12,6 +12,8 @@ import net.minecraft.util.EnumHand;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.RayTraceResult;
 import net.minecraft.world.World;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 import org.jetbrains.annotations.NotNull;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -38,6 +40,7 @@ public abstract class BlockJarMixin extends BlockTCTile {
         }
     }
 
+    @SideOnly(Side.CLIENT)
     @Override
     public boolean addHitEffects(@NotNull IBlockState state, World world, RayTraceResult target, @NotNull ParticleManager manager) {
         TileEntity tile = world.getTileEntity(target.getBlockPos());
