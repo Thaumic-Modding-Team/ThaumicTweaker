@@ -6,7 +6,7 @@
 - Added a new tweak to ensure that at least one theorycraft card does not require any items whenever an eligible item-free card is available
 - Added a new tweak that increases the likelihood of drawing theorycraft cards belonging to research categories with higher accumulated progress
 - Added a new tweak that prevents theorycraft cards from requiring vis crystals or essentia phials containing aspects that the player has not yet discovered through scanning
-- Added fixes to the Crimson Preator, he will now always spawn as a champion and properly generate a name
+- Added fixes to the Crimson Praetor, he will now always spawn as a champion and properly generate a name
 - Added fix for the Greater Crimson Portal's boss bar to work properly
 - Added fix for the Giant Taintacle to display its champion modifier on the boss bar
 - Added fix for a rare crash involving the Eldritch Warden spawn (Thaumic Augmentation)
